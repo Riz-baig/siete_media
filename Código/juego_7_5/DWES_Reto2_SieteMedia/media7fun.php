@@ -61,10 +61,12 @@ function calcularGanador($reparto, $apuesta) {
             $premio = 0;
         }
     }
+    return ['ganadores' => $ganadores,
+            'premio_total' => $total,
+            'premio_por_jugador' => $premio];
 }
 
 function crearFicheroApuestas($reparto, $resultado) {
-    // $resultado: array devuelto por calcularGanador()
 
     // Crear nombre del fichero con fecha y hora actuales
     $nombreFichero = 'apuestas_' . date('dmyHis') . '.txt';

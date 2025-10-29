@@ -1,5 +1,5 @@
 <?php
-include 'main7.php';
+include 'media7fun.php';
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") 
 {
